@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">PayNote</string>
+    <string name="notification_listener_permission_title">需要通知监听权限</string>
+    <string name="notification_listener_permission_desc">PayNote 需要监听支付通知来自动记录您的微信和支付宝交易。\n\n请点击下方按钮，在系统设置中开启「通知读取权限」。</string>
+    <string name="open_settings">打开系统设置</string>
+    <string name="empty_transactions">暂无交易记录</string>
+    <string name="transaction_list_title">交易记录</string>
+    <string name="source_wechat">微信</string>
+    <string name="source_alipay">支付宝</string>
+    <string name="today">今日</string>
+    <string name="this_week">本周</string>
+    <string name="this_month">本月</string>
+    <string name="statistics">统计</string>
+    <string name="total_amount">总额</string>
+    <string name="count">笔数</string>
+</resources>
